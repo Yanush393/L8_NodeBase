@@ -1,0 +1,21 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 8: Node.js основы",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "build": "set NODE_ENV=production&& node index.js",
+    "deploy": "set NODE_ENV=domain&& node index.js"
+  },
+  "keywords": [],
+  "author": "Янушкевич Максим Т-393 №25",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
